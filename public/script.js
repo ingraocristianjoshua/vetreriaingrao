@@ -7,7 +7,7 @@ window.addEventListener('load', () => {
     const truck = document.querySelector('.truck-container');
     
     if (preloader && truck) {
-        // Wait 1.5s to let user see the animation, then drive away
+        // Wait 800ms to let user see the animation quickly, then drive away
         setTimeout(() => {
             truck.classList.add('drive-away');
             
@@ -16,9 +16,9 @@ window.addEventListener('load', () => {
                 preloader.classList.add('fade-out');
                 document.body.style.overflow = ''; // Sblocca lo scroll
                 // Remove from DOM
-                setTimeout(() => preloader.style.display = 'none', 800);
-            }, 450); 
-        }, 1500);
+                setTimeout(() => preloader.style.display = 'none', 600);
+            }, 300); 
+        }, 800);
     }
 });
 
