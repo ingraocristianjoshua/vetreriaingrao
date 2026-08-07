@@ -6,9 +6,14 @@
     background: #ffffff;
     z-index: 999999;
     display: flex; flex-direction: column; align-items: center; justify-content: center;
-    transition: opacity 0.4s cubic-bezier(0.8, 0, 0.2, 1), visibility 0.4s;
+    transition: opacity 0.8s cubic-bezier(0.4, 0, 0.2, 1), transform 0.8s cubic-bezier(0.4, 0, 0.2, 1), filter 0.8s, visibility 0.8s;
 }
-#preloader.fade-out { opacity: 0; visibility: hidden; }
+#preloader.fade-out { 
+    opacity: 0; 
+    transform: scale(1.1); 
+    filter: blur(10px);
+    visibility: hidden; 
+}
 .preloader-content { text-align: center; }
 .truck-container {
     position: relative; width: 140px; margin: 0 auto 1.5rem;

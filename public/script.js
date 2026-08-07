@@ -16,7 +16,7 @@ window.addEventListener('load', () => {
                 preloader.classList.add('fade-out');
                 document.body.style.overflow = ''; // Sblocca lo scroll
                 // Remove from DOM
-                setTimeout(() => preloader.style.display = 'none', 600);
+                setTimeout(() => preloader.style.display = 'none', 900);
             }, 300); 
         }, 800);
     }
