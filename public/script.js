@@ -1,20 +1,24 @@
 // ===== PRELOADER =====
+// Blocca lo scroll mentre c'è il preloader
+document.body.style.overflow = 'hidden';
+
 window.addEventListener('load', () => {
     const preloader = document.getElementById('preloader');
     const truck = document.querySelector('.truck-container');
     
     if (preloader && truck) {
-        // Wait 1.2s to let user see the animation, then drive away
+        // Wait 1.5s to let user see the animation, then drive away
         setTimeout(() => {
             truck.classList.add('drive-away');
             
             // Fade out preloader background shortly after
             setTimeout(() => {
                 preloader.classList.add('fade-out');
-                // Remove from DOM to avoid blocking clicks
-                setTimeout(() => preloader.style.display = 'none', 600);
-            }, 400); 
-        }, 1200);
+                document.body.style.overflow = ''; // Sblocca lo scroll
+                // Remove from DOM
+                setTimeout(() => preloader.style.display = 'none', 800);
+            }, 450); 
+        }, 1500);
     }
 });
 
