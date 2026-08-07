@@ -772,7 +772,7 @@ body {
     .glass-nav { padding: 0.6rem 4%; }
     .nav-logo img { height: 36px; }
     .nav-brand { flex-direction: row; align-items: center; gap: 0.3rem; }
-    .nav-brand .brand-top, .nav-brand .brand-bottom { font-size: 1.05rem; letter-spacing: 0; line-height: 1; opacity: 1; }
+    .nav-brand .brand-top, .nav-brand .brand-bottom { font-size: 1.25rem; letter-spacing: 0; line-height: 1; opacity: 1; }
     .nav-brand .brand-top { font-weight: 800; }
     .nav-links { display: none; }
     .nav-cta { gap: 0.5rem; }

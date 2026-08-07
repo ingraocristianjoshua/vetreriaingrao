@@ -110,9 +110,15 @@ document.addEventListener('DOMContentLoaded', () => {
 });
 
 // ===== SMOOTH SCROLL =====
-document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+document.querySelectorAll('a[href^="#"], a[href^="/#"]').forEach(anchor => {
     anchor.addEventListener('click', function (e) {
-        const target = document.querySelector(this.getAttribute('href'));
+        const href = this.getAttribute('href');
+        // Extract the ID part, e.g. "/#lavori" -> "#lavori", "/#" -> "#home"
+        let targetId = href.startsWith('/#') ? href.substring(1) : href;
+        if (targetId === '#') targetId = '#home'; // fallback for root
+        
+        // Only prevent default and smooth scroll if the target exists on the CURRENT page
+        const target = document.querySelector(targetId);
         if (target) {
             e.preventDefault();
             target.scrollIntoView({ behavior: 'smooth' });
