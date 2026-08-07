@@ -12,6 +12,37 @@
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
+    <!-- PRELOADER -->
+    <div id="preloader">
+        <div class="preloader-content">
+            <div class="truck-container drive-in">
+                <svg class="truck-svg" viewBox="0 0 120 60" xmlns="http://www.w3.org/2000/svg">
+                    <!-- Chassis -->
+                    <rect x="10" y="50" width="70" height="4" fill="var(--secondary)" />
+                    <!-- Cabin -->
+                    <path d="M 80 25 C 80 22 83 20 86 20 L 98 20 C 102 20 106 23 109 27 L 115 37 C 117 39 118 42 118 45 L 118 52 C 118 54 116 56 114 56 L 80 56 Z" fill="var(--accent)" />
+                    <!-- Window -->
+                    <path d="M 85 24 L 96 24 C 98 24 100 25 102 27 L 107 35 L 85 35 Z" fill="#e0f7fa" />
+                    <!-- A-Frame -->
+                    <path d="M 25 50 L 40 15 L 48 15 L 63 50 M 32 35 L 56 35" fill="none" stroke="var(--secondary)" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" />
+                    <!-- Glass Panels -->
+                    <polygon points="28 48, 40 18, 42 18, 30 48" fill="rgba(255,255,255,0.9)" stroke="#81d4fa" stroke-width="1.5" />
+                    <polygon points="34 48, 44 18, 46 18, 36 48" fill="rgba(255,255,255,0.7)" stroke="#81d4fa" stroke-width="1.5" />
+                    <!-- Wheels -->
+                    <circle cx="30" cy="54" r="6" fill="#1a1a1a" class="wheel" />
+                    <circle cx="30" cy="54" r="2.5" fill="#e0e0e0" />
+                    <circle cx="100" cy="54" r="6" fill="#1a1a1a" class="wheel" />
+                    <circle cx="100" cy="54" r="2.5" fill="#e0e0e0" />
+                </svg>
+                <div class="speed-lines">
+                    <div class="line l1"></div>
+                    <div class="line l2"></div>
+                    <div class="line l3"></div>
+                </div>
+            </div>
+            <div class="preloader-text">Vetreria Ingrao...</div>
+        </div>
+    </div>
 
     <!-- Liquid Glass Background Orbs -->
     <div class="orb-container">
