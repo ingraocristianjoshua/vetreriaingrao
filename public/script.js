@@ -1,3 +1,23 @@
+// ===== PRELOADER =====
+window.addEventListener('load', () => {
+    const preloader = document.getElementById('preloader');
+    const truck = document.querySelector('.truck-container');
+    
+    if (preloader && truck) {
+        // Wait 1.2s to let user see the animation, then drive away
+        setTimeout(() => {
+            truck.classList.add('drive-away');
+            
+            // Fade out preloader background shortly after
+            setTimeout(() => {
+                preloader.classList.add('fade-out');
+                // Remove from DOM to avoid blocking clicks
+                setTimeout(() => preloader.style.display = 'none', 600);
+            }, 400); 
+        }, 1200);
+    }
+});
+
 // ===== SCROLL REVEAL =====
 const revealElements = document.querySelectorAll('.reveal');
 const observer = new IntersectionObserver((entries) => {
