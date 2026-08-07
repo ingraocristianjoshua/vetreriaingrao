@@ -797,7 +797,7 @@ body {
         position: absolute;
         top: 0.4rem;
         left: 0;
-        width: 64px;
+        width: 76px;
         height: calc(100% - 0.8rem);
         background: rgba(255, 255, 255, 0.75);
         border: 1px solid rgba(255, 255, 255, 1);

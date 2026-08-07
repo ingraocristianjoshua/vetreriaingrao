@@ -141,7 +141,7 @@ function updateIndicator() {
     const activeItem = document.querySelector('.mob-nav-item.active');
     if (activeItem && mobNavIndicator) {
         const itemCenterX = activeItem.offsetLeft + (activeItem.offsetWidth / 2);
-        const indicatorWidth = mobNavIndicator.offsetWidth || 64;
+        const indicatorWidth = mobNavIndicator.offsetWidth || 76;
         mobNavIndicator.style.transform = `translateX(${itemCenterX - (indicatorWidth / 2)}px)`;
     }
 }
