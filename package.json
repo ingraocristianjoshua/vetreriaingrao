@@ -1,0 +1,12 @@
+{
+  "name": "vetreriaingrao",
+  "version": "1.0.0",
+  "description": "Sito Vetreria Ingrao",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.22.2"
+  }
+}
