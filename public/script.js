@@ -1,26 +1,38 @@
 // ===== PRELOADER =====
-// Blocca lo scroll mentre c'è il preloader
 document.body.style.overflow = 'hidden';
+document.documentElement.style.overflow = 'hidden';
 
-window.addEventListener('load', () => {
+let preloaderDismissed = false;
+function dismissPreloader() {
+    if (preloaderDismissed) return;
+    preloaderDismissed = true;
+
     const preloader = document.getElementById('preloader');
     const truck = document.querySelector('.truck-container');
     
     if (preloader && truck) {
-        // Wait 800ms to let user see the animation quickly, then drive away
         setTimeout(() => {
             truck.classList.add('drive-away');
             
-            // Fade out preloader background shortly after
             setTimeout(() => {
                 preloader.classList.add('fade-out');
-                document.body.style.overflow = ''; // Sblocca lo scroll
-                // Remove from DOM
-                setTimeout(() => preloader.style.display = 'none', 900);
-            }, 300); 
-        }, 800);
+                document.body.style.overflow = '';
+                document.documentElement.style.overflow = '';
+                setTimeout(() => {
+                    preloader.style.display = 'none';
+                }, 800);
+            }, 250); 
+        }, 700);
+    } else if (preloader) {
+        preloader.style.display = 'none';
+        document.body.style.overflow = '';
+        document.documentElement.style.overflow = '';
     }
-});
+}
+
+window.addEventListener('load', dismissPreloader);
+// Fallback di sicurezza per reti mobili lente
+setTimeout(dismissPreloader, 2200);
 
 // ===== SCROLL REVEAL =====
 const revealElements = document.querySelectorAll('.reveal');
